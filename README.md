@@ -1,9 +1,9 @@
 <h1 align="left">Hi there 👋</h1>
 
 ## About Me
-AI Engineer focused on computer vision multimodal systems and production ML pipelines  
-I build end to end AI solutions including dataset generation model training and deployment  
-I also develop full stack platforms for geodata processing job orchestration and workflow automation  
+AI Engineer specialized in Machine Learning Deep Learning and Large Language Model systems.
+Experienced in computer vision object detection and synthetic dataset generation using diffusion models and GANs.
+Worked on LLM and RAG based pipelines for knowledge driven analysis and intelligent automation. Passionate about building scalable AI systems and improving model performance in real world applications.
 
 ## Socials
 <p align="left">
