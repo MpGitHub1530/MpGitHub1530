@@ -18,6 +18,4 @@ Worked on LLM and RAG based pipelines for knowledge driven analysis and intellig
   </a>
 </p>
 
-## Professional Projects Experience
-1.  DminE  - Object detection using real and synthetic data, diffusion and GAN based expansion YOLO training and LLM RAG based intelligent analysis pipelines
-2.  KiWa -  Geodata processing for early fire detection
+
